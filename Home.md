@@ -12,3 +12,7 @@ Today Online Examination System has become a fast growing examination method bec
 * Could Update Profile
 * Log out after the over.
 * Admin Panel
+
+## Project objective
+
+Online examination system is a non removable examination pattern of today’s life.We need more time saving and more accurate examination system as the number of applicants is increasing day by day.
